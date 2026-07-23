@@ -1,9 +1,10 @@
 from utils.llm import llm
 from langchain_core.messages import AIMessage
 from knowledge_base.admission_kb import ADMISSION_KB
+
 def admission_agent(state):
-    question=state["message"][-1].content
-    context="\n".join(ADMISSION_KB.values())
+    question = state["messages"][-1].content
+    context = "\n".join(ADMISSION_KB.values())
     prompt = f"""
     You are a university admission officer.
 
