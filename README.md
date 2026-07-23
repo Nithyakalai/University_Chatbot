@@ -46,7 +46,7 @@ Each agent answers using its own domain-specific knowledge base. Conversation st
 | **Hostel** | "What are the hostel room types?", "What is the curfew time?", "Are there WiFi facilities?" |
 | **Placements** | "What companies visit campus?", "What is the average package?", "How many internships are available?" |
 | **Academics** | "What is the minimum attendance?", "How is GPA calculated?", "Are supplementary exams available?" |
-| **Memory** | "What is my name?", "My name is Nithya" |
+| **Memory** | "What was my previous query about?", "Previous query was about admission fees " |
 
 ---
 
